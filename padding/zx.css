@@ -1,0 +1,104 @@
+/* #t{
+    border: solid;
+    border-color:red ;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 50px 25px 40px 50px;
+}
+#f{
+     border: dashed;
+    border-color: darkgreen;
+    border-radius: 15px;
+   
+    padding: 20px;
+    margin: 2px 30px 10px 20px;
+    
+}
+
+#k{
+    border: solid;
+    border-color: yellow;
+    border-radius: 30px;
+    padding: 25px;
+    margin: 10px 30px 25px 40px;
+
+}
+
+#l{
+    border-style: groove;
+    border-color: rgb(255,0,0);
+    border-radius: 20px;
+    margin: 20px 50px 80px 25px;
+    padding-bottom: 50px ;
+    padding-top: 25px;
+    padding-left: 10px;
+    
+}
+
+#m{
+    border-style: ridge;
+    border-color: cyan;
+    border-radius: 30px;
+    padding: 20px;
+
+}
+#tas{
+    border-style: dashed;
+    border-color: aqua;
+    border: 50px 50px 50px 50px;
+    padding-top: 22px;
+    margin: 20px 30px 30px 20px;
+    border-radius: 40px;
+    font-size: ;
+} */
+/* #red{
+border: 2px solid green;
+height: 50vh;
+width: 40vw;
+}
+
+#cow{
+    font-size: 3rem;
+}
+#paragraph{
+    font-size: 2rem;
+}
+#pbox{
+    border: 2px solid blue;
+    height: 50vh;
+    width: 50vw;
+}
+#cbox{
+    border: 2px solid red;
+    width: 50%;
+}
+
+div {
+    border: 2px solid blue;
+} */
+
+div {
+    border: 2px solid black;
+}
+
+h2 {
+    font-size: 3rem;
+}
+
+p {
+    font-size: 2rem;
+}
+
+.d {
+    margin-top: 10px;
+}
+
+.p {
+    border: 2px solid red;
+    width: 50%;
+}
+
+#d {
+    padding: 1rem;
+    margin: 2rem;
+}
